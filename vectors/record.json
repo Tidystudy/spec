@@ -1,0 +1,865 @@
+{
+  "specification": "record-format.md, version 0 (draft)",
+  "description": "A record that grows over fetches and an import, then a withdrawal (sections 5 to 7).",
+  "vectors": [
+    {
+      "id": "record-01",
+      "note": "One record over several steps. Apply the steps in order. For a fetch or import, take the random values in the given order for the new leaves in their sorted order.",
+      "steps": [
+        {
+          "step": "fetch",
+          "note": "First fetch. Case 10 has no text for the variable note. The cells are delivered unsorted.",
+          "source": "survey-1",
+          "cells": [
+            {
+              "case": "2",
+              "variable": "note",
+              "kind": "text",
+              "value": "caf\u00e9"
+            },
+            {
+              "case": "2",
+              "variable": "age",
+              "kind": "text",
+              "value": "19"
+            },
+            {
+              "case": "2",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "5"
+            },
+            {
+              "case": "10",
+              "variable": "note",
+              "kind": "none"
+            },
+            {
+              "case": "10",
+              "variable": "age",
+              "kind": "text",
+              "value": "052"
+            },
+            {
+              "case": "10",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "-99"
+            },
+            {
+              "case": "1",
+              "variable": "note",
+              "kind": "text",
+              "value": ""
+            },
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "34"
+            },
+            {
+              "case": "1",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "3"
+            }
+          ],
+          "random_values": [
+            "abdf1ea8321aea8e18c1668b14115245ddf5261c992fedc096e8ea305993fbb9",
+            "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9",
+            "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01",
+            "7a695c3b4069052efcbafc7166ed2d298349a9c1e6c55228f5fe7a3e01bc4c05",
+            "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9",
+            "505ed4bd4efb64b953da2f6d9ea6adbf0f2b34a249cc365f5e491abecbdc39be",
+            "27923798efa6a5e606bb9b7251644234aa6a4ef5ca8db565984c6fe6e736afe2",
+            "330e82845bcef78636fb7ad78cfae13e2dedc917383d69943cc80da1f1313847",
+            "a4fa99f6ab0ce4d90627113c5296823412bd237046c128f8f7b70e7332aec0ac"
+          ],
+          "expect": {
+            "new_leaves": [
+              {
+                "index": 0,
+                "case": "1",
+                "variable": "Q01",
+                "kind": "text",
+                "value": "3",
+                "leaf_hash": "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920"
+              },
+              {
+                "index": 1,
+                "case": "1",
+                "variable": "age",
+                "kind": "text",
+                "value": "34",
+                "leaf_hash": "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b"
+              },
+              {
+                "index": 2,
+                "case": "1",
+                "variable": "note",
+                "kind": "text",
+                "value": "",
+                "leaf_hash": "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd"
+              },
+              {
+                "index": 3,
+                "case": "10",
+                "variable": "Q01",
+                "kind": "text",
+                "value": "-99",
+                "leaf_hash": "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104"
+              },
+              {
+                "index": 4,
+                "case": "10",
+                "variable": "age",
+                "kind": "text",
+                "value": "052",
+                "leaf_hash": "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2"
+              },
+              {
+                "index": 5,
+                "case": "10",
+                "variable": "note",
+                "kind": "none",
+                "leaf_hash": "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25"
+              },
+              {
+                "index": 6,
+                "case": "2",
+                "variable": "Q01",
+                "kind": "text",
+                "value": "5",
+                "leaf_hash": "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5"
+              },
+              {
+                "index": 7,
+                "case": "2",
+                "variable": "age",
+                "kind": "text",
+                "value": "19",
+                "leaf_hash": "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf"
+              },
+              {
+                "index": 8,
+                "case": "2",
+                "variable": "note",
+                "kind": "text",
+                "value": "caf\u00e9",
+                "leaf_hash": "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8"
+              }
+            ],
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          }
+        },
+        {
+          "step": "fetch",
+          "note": "Second fetch. Case 11 is new, the variable Q02 is new, one answer of case 2 changed, and case 10 now has a text for note. Cases 2 and 10 have no text for Q02. Unchanged cells get no leaf.",
+          "source": "survey-1",
+          "cells": [
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "34"
+            },
+            {
+              "case": "1",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "3"
+            },
+            {
+              "case": "1",
+              "variable": "note",
+              "kind": "text",
+              "value": ""
+            },
+            {
+              "case": "1",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            },
+            {
+              "case": "2",
+              "variable": "age",
+              "kind": "text",
+              "value": "19"
+            },
+            {
+              "case": "2",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "4"
+            },
+            {
+              "case": "2",
+              "variable": "note",
+              "kind": "text",
+              "value": "caf\u00e9"
+            },
+            {
+              "case": "2",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "10",
+              "variable": "age",
+              "kind": "text",
+              "value": "052"
+            },
+            {
+              "case": "10",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "-99"
+            },
+            {
+              "case": "10",
+              "variable": "note",
+              "kind": "text",
+              "value": "late answer"
+            },
+            {
+              "case": "10",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "11",
+              "variable": "age",
+              "kind": "text",
+              "value": "41"
+            },
+            {
+              "case": "11",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "2"
+            },
+            {
+              "case": "11",
+              "variable": "note",
+              "kind": "text",
+              "value": "new case"
+            },
+            {
+              "case": "11",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            }
+          ],
+          "random_values": [
+            "09c1755d4ae1c25510c7d9b0a2248b423c539d6b150073f943659621597d55fc",
+            "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef",
+            "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95",
+            "1b2dabe3762545f12e83c498ce6aa9b75917a2721445370b1676e60052e11fbd",
+            "115247548d519606c91bdf62fd9cbefb36fc028d8ae6885676eeaf383ece30da",
+            "f4d6bcb9a5335845d5d84991f0aa159062ac8f07aceea8f3c3a691bb6da9d7f3",
+            "655822ed1b8c4bbc9b5ab1f6e642ec7573fdf51395d3ee2ad1f0b7ea3520347a",
+            "d52f477c366e773c44f5a6a570d63aab530b61ff99ebda3d8bf8f001de3ba902",
+            "9bbd16eade80745c935ba74e42a6518d97feea0106b98b4283448a9fb4d8777f"
+          ],
+          "expect": {
+            "new_leaves": [
+              {
+                "index": 9,
+                "case": "1",
+                "variable": "Q02",
+                "kind": "text",
+                "value": "1",
+                "leaf_hash": "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed"
+              },
+              {
+                "index": 10,
+                "case": "10",
+                "variable": "Q02",
+                "kind": "none",
+                "leaf_hash": "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc"
+              },
+              {
+                "index": 11,
+                "case": "10",
+                "variable": "note",
+                "kind": "text",
+                "value": "late answer",
+                "leaf_hash": "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b"
+              },
+              {
+                "index": 12,
+                "case": "11",
+                "variable": "Q01",
+                "kind": "text",
+                "value": "2",
+                "leaf_hash": "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3"
+              },
+              {
+                "index": 13,
+                "case": "11",
+                "variable": "Q02",
+                "kind": "text",
+                "value": "1",
+                "leaf_hash": "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5"
+              },
+              {
+                "index": 14,
+                "case": "11",
+                "variable": "age",
+                "kind": "text",
+                "value": "41",
+                "leaf_hash": "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0"
+              },
+              {
+                "index": 15,
+                "case": "11",
+                "variable": "note",
+                "kind": "text",
+                "value": "new case",
+                "leaf_hash": "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e"
+              },
+              {
+                "index": 16,
+                "case": "2",
+                "variable": "Q01",
+                "kind": "text",
+                "value": "4",
+                "leaf_hash": "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817"
+              },
+              {
+                "index": 17,
+                "case": "2",
+                "variable": "Q02",
+                "kind": "none",
+                "leaf_hash": "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae"
+              }
+            ],
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        },
+        {
+          "step": "fetch",
+          "note": "Third fetch. Nothing changed, so there is no new leaf and the root hash stays.",
+          "source": "survey-1",
+          "cells": [
+            {
+              "case": "11",
+              "variable": "age",
+              "kind": "text",
+              "value": "41"
+            },
+            {
+              "case": "11",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "2"
+            },
+            {
+              "case": "11",
+              "variable": "note",
+              "kind": "text",
+              "value": "new case"
+            },
+            {
+              "case": "11",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            },
+            {
+              "case": "10",
+              "variable": "age",
+              "kind": "text",
+              "value": "052"
+            },
+            {
+              "case": "10",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "-99"
+            },
+            {
+              "case": "10",
+              "variable": "note",
+              "kind": "text",
+              "value": "late answer"
+            },
+            {
+              "case": "10",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "2",
+              "variable": "age",
+              "kind": "text",
+              "value": "19"
+            },
+            {
+              "case": "2",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "4"
+            },
+            {
+              "case": "2",
+              "variable": "note",
+              "kind": "text",
+              "value": "caf\u00e9"
+            },
+            {
+              "case": "2",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "34"
+            },
+            {
+              "case": "1",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "3"
+            },
+            {
+              "case": "1",
+              "variable": "note",
+              "kind": "text",
+              "value": ""
+            },
+            {
+              "case": "1",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            }
+          ],
+          "random_values": [],
+          "expect": {
+            "new_leaves": [],
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        },
+        {
+          "step": "fetch",
+          "note": "A fetch that delivers no cell changes nothing.",
+          "source": "survey-1",
+          "cells": [],
+          "random_values": [],
+          "expect": {
+            "new_leaves": [],
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        },
+        {
+          "step": "fetch",
+          "note": "Fourth fetch. For case 11, note is no longer delivered and Q01 is now the empty text.",
+          "source": "survey-1",
+          "cells": [
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "34"
+            },
+            {
+              "case": "1",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "3"
+            },
+            {
+              "case": "1",
+              "variable": "note",
+              "kind": "text",
+              "value": ""
+            },
+            {
+              "case": "1",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            },
+            {
+              "case": "2",
+              "variable": "age",
+              "kind": "text",
+              "value": "19"
+            },
+            {
+              "case": "2",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "4"
+            },
+            {
+              "case": "2",
+              "variable": "note",
+              "kind": "text",
+              "value": "caf\u00e9"
+            },
+            {
+              "case": "2",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "10",
+              "variable": "age",
+              "kind": "text",
+              "value": "052"
+            },
+            {
+              "case": "10",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "-99"
+            },
+            {
+              "case": "10",
+              "variable": "note",
+              "kind": "text",
+              "value": "late answer"
+            },
+            {
+              "case": "10",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "11",
+              "variable": "age",
+              "kind": "text",
+              "value": "41"
+            },
+            {
+              "case": "11",
+              "variable": "Q01",
+              "kind": "text",
+              "value": ""
+            },
+            {
+              "case": "11",
+              "variable": "note",
+              "kind": "none"
+            },
+            {
+              "case": "11",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            }
+          ],
+          "random_values": [
+            "066a857c957dd7a910bca199498d7529c245a1e9dfc24bb5f405ac4e9f758983",
+            "1ff5ac741aad714230a090280f7b12521b8ffc92ed1b4b9f0dfdd12452f6784c"
+          ],
+          "expect": {
+            "new_leaves": [
+              {
+                "index": 18,
+                "case": "11",
+                "variable": "Q01",
+                "kind": "text",
+                "value": "",
+                "leaf_hash": "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4"
+              },
+              {
+                "index": 19,
+                "case": "11",
+                "variable": "note",
+                "kind": "none",
+                "leaf_hash": "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e"
+              }
+            ],
+            "tree_size": 20,
+            "root_hash": "c0291432badf09705cb0feaa28da695d5c8275c7387e59079068cc748a19919d"
+          }
+        },
+        {
+          "step": "fetch",
+          "note": "Fifth fetch. For case 11, Q01 is no longer delivered. The empty text and nothing are different.",
+          "source": "survey-1",
+          "cells": [
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "34"
+            },
+            {
+              "case": "1",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "3"
+            },
+            {
+              "case": "1",
+              "variable": "note",
+              "kind": "text",
+              "value": ""
+            },
+            {
+              "case": "1",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            },
+            {
+              "case": "2",
+              "variable": "age",
+              "kind": "text",
+              "value": "19"
+            },
+            {
+              "case": "2",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "4"
+            },
+            {
+              "case": "2",
+              "variable": "note",
+              "kind": "text",
+              "value": "caf\u00e9"
+            },
+            {
+              "case": "2",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "10",
+              "variable": "age",
+              "kind": "text",
+              "value": "052"
+            },
+            {
+              "case": "10",
+              "variable": "Q01",
+              "kind": "text",
+              "value": "-99"
+            },
+            {
+              "case": "10",
+              "variable": "note",
+              "kind": "text",
+              "value": "late answer"
+            },
+            {
+              "case": "10",
+              "variable": "Q02",
+              "kind": "none"
+            },
+            {
+              "case": "11",
+              "variable": "age",
+              "kind": "text",
+              "value": "41"
+            },
+            {
+              "case": "11",
+              "variable": "Q01",
+              "kind": "none"
+            },
+            {
+              "case": "11",
+              "variable": "note",
+              "kind": "none"
+            },
+            {
+              "case": "11",
+              "variable": "Q02",
+              "kind": "text",
+              "value": "1"
+            }
+          ],
+          "random_values": [
+            "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          ],
+          "expect": {
+            "new_leaves": [
+              {
+                "index": 20,
+                "case": "11",
+                "variable": "Q01",
+                "kind": "none",
+                "leaf_hash": "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f"
+              }
+            ],
+            "tree_size": 21,
+            "root_hash": "c1eefc9fcde08ecf00fdf59aff2e285b67ccbbe010fd53033f124a265434ac84"
+          }
+        },
+        {
+          "step": "fetch",
+          "note": "A fetch with the same case and variable twice must be refused. It changes nothing.",
+          "source": "survey-1",
+          "cells": [
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "34"
+            },
+            {
+              "case": "1",
+              "variable": "age",
+              "kind": "text",
+              "value": "35"
+            }
+          ],
+          "expect": {
+            "refused": true,
+            "tree_size": 21,
+            "root_hash": "c1eefc9fcde08ecf00fdf59aff2e285b67ccbbe010fd53033f124a265434ac84"
+          }
+        },
+        {
+          "step": "import",
+          "note": "Import from a second source that uses the same case numbers. The list has no cell for case 2 and sleep, so that cell has the kind none.",
+          "source": "diary-1",
+          "cells": [
+            {
+              "case": "1",
+              "variable": "mood",
+              "kind": "text",
+              "value": "7"
+            },
+            {
+              "case": "2",
+              "variable": "mood",
+              "kind": "text",
+              "value": "4"
+            },
+            {
+              "case": "1",
+              "variable": "sleep",
+              "kind": "text",
+              "value": "6.5"
+            }
+          ],
+          "random_values": [
+            "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788",
+            "f055b1710ffc1f5d546d4a559663422e1cd3eab2de29da865fcffcc42477af51",
+            "6d68d52396f308ff7cc379c520ca8900fd9ed12f99e7503d504f6763b31fbe31",
+            "c7a7d18e54ced45feed5e43e9656e45aad964665d92b430ec4b2c7be1f4c6c97"
+          ],
+          "expect": {
+            "new_leaves": [
+              {
+                "index": 21,
+                "case": "1",
+                "variable": "mood",
+                "kind": "text",
+                "value": "7",
+                "leaf_hash": "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd"
+              },
+              {
+                "index": 22,
+                "case": "1",
+                "variable": "sleep",
+                "kind": "text",
+                "value": "6.5",
+                "leaf_hash": "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c"
+              },
+              {
+                "index": 23,
+                "case": "2",
+                "variable": "mood",
+                "kind": "text",
+                "value": "4",
+                "leaf_hash": "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912"
+              },
+              {
+                "index": 24,
+                "case": "2",
+                "variable": "sleep",
+                "kind": "none",
+                "leaf_hash": "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+              }
+            ],
+            "tree_size": 25,
+            "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f"
+          }
+        },
+        {
+          "step": "withdrawal",
+          "note": "A withdrawal of a case that was never recorded changes nothing.",
+          "source": "survey-1",
+          "case": "99",
+          "expect": {
+            "deleted_indexes": [],
+            "tree_size": 25,
+            "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f"
+          }
+        },
+        {
+          "step": "withdrawal",
+          "note": "Case 2 of survey-1 withdraws. Values and random values of these leaves are deleted. Every leaf hash stays. Case 2 of diary-1 is another source and stays.",
+          "source": "survey-1",
+          "case": "2",
+          "expect": {
+            "deleted_indexes": [
+              6,
+              7,
+              8,
+              16,
+              17
+            ],
+            "tree_size": 25,
+            "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f"
+          }
+        },
+        {
+          "step": "withdrawal",
+          "note": "The same withdrawal again changes nothing.",
+          "source": "survey-1",
+          "case": "2",
+          "expect": {
+            "deleted_indexes": [],
+            "tree_size": 25,
+            "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f"
+          }
+        }
+      ],
+      "final_leaf_hashes": [
+        "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+        "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+        "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+        "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+        "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+        "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+        "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+        "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+        "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+        "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+        "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+        "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+        "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+        "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+        "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+        "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+        "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+        "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+        "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+        "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+        "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+        "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+        "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+        "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+        "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3343 @@
+{
+  "specification": "record-format.md, version 0 (draft)",
+  "description": "Parts of the record in record.json after its last step, valid and not valid (section 8).",
+  "vectors": [
+    {
+      "id": "part-01",
+      "valid": true,
+      "note": "Seven cells from two sources, with the two earlier states of the record.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-02",
+      "valid": true,
+      "note": "The same part without earlier states.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": []
+      }
+    },
+    {
+      "id": "part-03",
+      "valid": true,
+      "note": "A part that shares no cell is valid.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-04",
+      "valid": true,
+      "note": "Earlier states with the tree size 0 and with the tree size of the part.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 0,
+            "root_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "tree_size": 25,
+            "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-05",
+      "valid": true,
+      "note": "A part of an empty record.",
+      "part": {
+        "tree_size": 0,
+        "root_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "leaf_hashes": [],
+        "shared_cells": [],
+        "earlier_states": [
+          {
+            "tree_size": 0,
+            "root_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-06",
+      "valid": false,
+      "note": "One value is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "35",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-07",
+      "valid": false,
+      "note": "One value has a trailing space added.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34 ",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-08",
+      "valid": false,
+      "note": "One random value is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "0d073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-09",
+      "valid": false,
+      "note": "One random value is too short (31 bytes).",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ff"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-10",
+      "valid": false,
+      "note": "An empty text is given as the kind none.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "none",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-11",
+      "valid": false,
+      "note": "The kind none is given as an empty text.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "text",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef",
+            "value": ""
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-12",
+      "valid": false,
+      "note": "The source label of one cell is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-13",
+      "valid": false,
+      "note": "The case of one cell is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "2",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-14",
+      "valid": false,
+      "note": "The variable of one cell is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "Age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-15",
+      "valid": false,
+      "note": "One cell names the index of another leaf.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-16",
+      "valid": false,
+      "note": "One cell is listed twice.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          },
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-17",
+      "valid": false,
+      "note": "One index is equal to the tree size.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 25,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-18",
+      "valid": false,
+      "note": "One index is negative.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": -1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-19",
+      "valid": false,
+      "note": "One leaf hash that belongs to no shared cell is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "0428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-20",
+      "valid": false,
+      "note": "The last leaf hash is missing.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-21",
+      "valid": false,
+      "note": "Two leaf hashes are swapped.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-22",
+      "valid": false,
+      "note": "The tree size is one too small.",
+      "part": {
+        "tree_size": 24,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-23",
+      "valid": false,
+      "note": "The root hash is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "039bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-24",
+      "valid": false,
+      "note": "The root hash of an earlier state is changed.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "0f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-25",
+      "valid": false,
+      "note": "The tree size of an earlier state is one too large.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 10,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-26",
+      "valid": false,
+      "note": "An earlier state has a negative tree size.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": -1,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-27",
+      "valid": false,
+      "note": "A cell of the kind none has a value. Its leaf hash would match without the value.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef",
+            "value": ""
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-28",
+      "valid": false,
+      "note": "A cell of the kind text has no value.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-29",
+      "valid": false,
+      "note": "A cell has an unknown kind.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "number",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-30",
+      "valid": false,
+      "note": "One random value is written in upper case. Its bytes are right.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "E162028283ACB5867A05901F3F03AD222B629ECA81F0C30EDC28DBF2421A9CC9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-31",
+      "valid": false,
+      "note": "One leaf hash is written in upper case. Its bytes are right.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ED08E2EB1C142C5DA3A0D8162A7B24F943F228319AEADF9FD1E402A19B119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "part-32",
+      "valid": false,
+      "note": "An earlier state is larger than the part.",
+      "part": {
+        "tree_size": 25,
+        "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f",
+        "leaf_hashes": [
+          "ed08e2eb1c142c5da3a0d8162a7b24f943f228319aeadf9fd1e402a19b119920",
+          "0751e63d4595967dad8acbdcd13809eadcb68fa41d6caa34100a20a11df2101b",
+          "e9564c506dfa6af3604618347ed7fa4255486ca984a7e1aa18871e0b339b68fd",
+          "6bed4c7f1a63502a984dd5b49a37b573b398f10ecf2044e7eca74eccc1827104",
+          "525e2227d39d68d45c53b4af7abfae914236c525b2b53b134a607eaf78888dd2",
+          "a428dbf4debc6579f6e409d951fa4a309ecce6f6703e5e7a7e771b7a6a35fb25",
+          "e4c3540eb2d33558cdc14529483dbc95e48feb79c6509c87aa6137f402a319b5",
+          "83c02e8f5a547e3e831f4212f454b7c8d0b8bf964b25b62a9b049fc48f88dacf",
+          "08d3012f47c5e40adf04829ef7323a64dd05003945960044b04546999f56dff8",
+          "751bd71ef62934c6cf33405beead99223e4b5ca10916a59319b1ca29951035ed",
+          "c47dd565f5f7c5d8c0337597d401dda6855d3f3b1acec318ed551919793eb9cc",
+          "5194567647d7ab14bce125c224fc2a483ea18fae9d0a9b3939ac29620b8d1d3b",
+          "592c6dad8eb9d44e53796b4eb1bf56a910960408ca8ce070009c189e7b320ff3",
+          "d11eac7735ad7b134b8e5f73f54573a85ff4f5d68f11b20c4afa7c0d84628ef5",
+          "3bb3fda632d28b1be5cf2a44b9e63a7c785e4453d4440f1223c3ef236fccbee0",
+          "41b21c6c5423e5d6b7593c6ef212cc7a5a20890d24905d586330851f532c425e",
+          "1318f42fbf7c93dd276c8c90300a87e0c2b632bac8ab9f21b6c91d208fcde817",
+          "6aa48d18aad1c4727c83eaaa61b05d95f1950279fca113b523b3147f45376cae",
+          "1a8421af747a2e0b5a403b612905425b1a55c2c5c51da879d2bef683b839abb4",
+          "4b9fa733f66e3cad7d5ad8fc2bb3c716a6485563143ceca262d51acec35d333e",
+          "ff3cc85e3f63180487cba96ff71d84cec8275540cdb45484437fa4adc5bdc76f",
+          "f1d1302118824d9169bcfcb4a2b07e44e3dae8a53124fcf363570415752120dd",
+          "ca7507eb836c5a07f7460f0410a6f0348d305d074f3800e0f144c6168f7b165c",
+          "2ed957aa93ba831200f44f91394ebbd9646df1fa90bad628417b2384cb82a912",
+          "349ad26264dcebf6256702e4b1197ba1d8b946a8d91971a21edae6b8b989aba7"
+        ],
+        "shared_cells": [
+          {
+            "index": 1,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "age",
+            "kind": "text",
+            "value": "34",
+            "random_value": "e162028283acb5867a05901f3f03ad222b629eca81f0c30edc28dbf2421a9cc9"
+          },
+          {
+            "index": 2,
+            "source": "survey-1",
+            "case": "1",
+            "variable": "note",
+            "kind": "text",
+            "value": "",
+            "random_value": "c917edb74da3f580c07db4424110799f1fe22d9ecc076df7f7d1c6446f891c01"
+          },
+          {
+            "index": 4,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "age",
+            "kind": "text",
+            "value": "052",
+            "random_value": "cd073e5cd2d513fb874dc3769dd677e16565d35a25efcf80a2c0ddbd1957ffa9"
+          },
+          {
+            "index": 11,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "note",
+            "kind": "text",
+            "value": "late answer",
+            "random_value": "bea21e82bb80e09d90f571e9c2f57ebb81db1d2c9e6ae6d2641a53f21f500e95"
+          },
+          {
+            "index": 10,
+            "source": "survey-1",
+            "case": "10",
+            "variable": "Q02",
+            "kind": "none",
+            "random_value": "c89d94d7ece0b3e4c380e95fffe3c25db8ac428ebb79b23d9d5da59a202d00ef"
+          },
+          {
+            "index": 20,
+            "source": "survey-1",
+            "case": "11",
+            "variable": "Q01",
+            "kind": "none",
+            "random_value": "cb0ddbfe318da84f710b2acd71d49311631980f68130bc8932a1f0b6078d15ec"
+          },
+          {
+            "index": 21,
+            "source": "diary-1",
+            "case": "1",
+            "variable": "mood",
+            "kind": "text",
+            "value": "7",
+            "random_value": "4ad5d06b1de3ea93f9d4e948cd2507047f0d14e55d2aa17d700ecb2995e60788"
+          }
+        ],
+        "earlier_states": [
+          {
+            "tree_size": 9,
+            "root_hash": "5f70a114b5628fc24d1c00242676e2932761dde0798c0e15f8497007b628fdb3"
+          },
+          {
+            "tree_size": 18,
+            "root_hash": "e9b3e2706557baa3f77a31fb4ed3764610d0bd387c361ccf000474fbf7cd624b"
+          },
+          {
+            "tree_size": 26,
+            "root_hash": "639bfc09ad64763ca92d0a3d49dde0ee3f02df597060603db0aa9554c694a52f"
+          }
+        ]
+      }
+    }
+  ]
+}

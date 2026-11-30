@@ -1,0 +1,36 @@
+# Checks that the test vectors match the specification, in two ways:
+# the Python script writes them again without a difference, and the R script
+# computes them again. One job on Linux keeps the cost low.
+# Actions and the R image are pinned. The comment names the release.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  vectors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Write the vectors again and compare
+        run: |
+          python3 tools/make_vectors.py
+          git diff --exit-code -- vectors
+
+      - name: Compute the vectors again in R
+        run: |
+          docker run --rm -v "$PWD:/spec" \
+            rocker/r-ver@sha256:b344cf44c8cfb787d9e091cb88a9694fbc771e7600edaa7b545030babfc05bf3 \
+            bash -c "install2.r --error jsonlite > /dev/null && Rscript /spec/tools/check_vectors.R /spec/vectors"
